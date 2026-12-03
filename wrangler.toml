@@ -1,0 +1,19 @@
+name = "gamphabet-ai-test"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+keep_vars = true
+
+# Keeps error messages so they can be read in the dashboard.
+[observability]
+enabled = true
+
+[ai]
+binding = "AI"
+
+# Slows down guessing of the access code and heavy use.
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "7421"
+  [ratelimits.simple]
+  limit = 8
+  period = 60
