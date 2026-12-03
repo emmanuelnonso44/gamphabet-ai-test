@@ -9,4 +9,5 @@ GAMPHABET AI test (separate from your live app and live Worker)
 
 Do not put your access code in any file or on GitHub.
 Keep the Cloudflare account on the Free plan while testing, so AI use stops at the daily allowance instead of billing you.
+Updating: upload worker.js, page.js and README.txt to the same repository.
 This test has ONE shared access code. It is not yet a system for selling codes.
